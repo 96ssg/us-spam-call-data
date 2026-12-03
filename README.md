@@ -43,3 +43,7 @@ Updated automatically on FTC posting days. A day the FTC posts late is replaced 
 The FTC source data is a US government work. This aggregation is released under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit
 "Area Code Watch (blog.96ssg.com), from FTC Do Not Call data".
+
+## Related open data
+
+- [class-action-settlements-data](https://github.com/96ssg/class-action-settlements-data): open US class action settlements and claim deadlines, from [Claimday](https://claimday.96ssg.com/).
